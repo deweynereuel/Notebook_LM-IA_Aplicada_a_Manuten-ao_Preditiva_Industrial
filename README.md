@@ -246,8 +246,8 @@ Dados de Inspeção e Laboratório: Informações detalhadas vindas de análises
 
 ```
 .
-├── README.md          # este arquivo — caderno temático completo
 ├── Notebook           # Link para o Notebook onde foi realizado a pesquisa
+├── README.md          # este arquivo — caderno temático completo
 ```
 
 ---
